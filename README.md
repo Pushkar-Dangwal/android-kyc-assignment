@@ -29,12 +29,15 @@ Kotlin, Jetpack Compose, Koin, Retrofit, Moshi, Coil, CameraX, and local app sto
 
 | Figure 1 | Figure 2 |
 | --- | --- |
-| ![Accounts Screen](screenshots/accounts.png)<br><sub>Accounts screen with Pending and Verified KYC tabs, search, filters, and account cards.</sub> | ![Account Details Screen](screenshots/details.png)<br><sub>Account details screen with KYC profile, IFSC branch resolution, and selfie KYC action.</sub> |
+| ![Accounts Screen](screenshots/Accounts.png)<br><sub>Accounts screen with Pending and Verified KYC tabs, search, filters, and account cards.</sub> | ![Account Details Screen](screenshots/Details.png)<br><sub>Account details screen with KYC profile, IFSC branch resolution, and selfie KYC action.</sub> |
 
 | Figure 3 | Figure 4 |
 | --- | --- |
-| ![Accounts Screen Dark Mode](screenshots/accounts_dark.png)<br><sub>Accounts screen in dark mode.</sub> | ![Account Details Screen Dark Mode](screenshots/details_dark.png)<br><sub>Account details screen in dark mode.</sub> |
+| ![Accounts Screen Dark Mode](screenshots/Accounts_Dark.png)<br><sub>Accounts screen in dark mode.</sub> | ![Account Details Screen Dark Mode](screenshots/Details_Dark.png)<br><sub>Account details screen in dark mode.</sub> |
 
 ## Recording
 
-[Watch demo recording](recordings/demo.mp4)
+<video controls width="400">
+  <source src="recordings/demo.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
