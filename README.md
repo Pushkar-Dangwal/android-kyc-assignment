@@ -37,7 +37,6 @@ Kotlin, Jetpack Compose, Koin, Retrofit, Moshi, Coil, CameraX, and local app sto
 
 ## Recording
 
-<video controls width="400">
-  <source src="recordings/demo.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+
+https://github.com/user-attachments/assets/d7e3f102-687c-441a-81f7-fc43bc9ad6e8
+
